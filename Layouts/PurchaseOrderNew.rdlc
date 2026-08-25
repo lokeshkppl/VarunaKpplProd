@@ -1,0 +1,272 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="freightAmnt">
+          <DataField>freightAmnt</DataField>
+        </Field>
+        <Field Name="freightAmntFormat">
+          <DataField>freightAmntFormat</DataField>
+        </Field>
+        <Field Name="ContactPer">
+          <DataField>ContactPer</DataField>
+        </Field>
+        <Field Name="Sign">
+          <DataField>Sign</DataField>
+        </Field>
+        <Field Name="Destination_PurchaseHeader">
+          <DataField>Destination_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="No_PurchaseHeader">
+          <DataField>No_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="TransportMethod_PurchaseHeader">
+          <DataField>TransportMethod_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="AgentName">
+          <DataField>AgentName</DataField>
+        </Field>
+        <Field Name="VendHomePage">
+          <DataField>VendHomePage</DataField>
+        </Field>
+        <Field Name="Indentdate">
+          <DataField>Indentdate</DataField>
+        </Field>
+        <Field Name="LocWeb">
+          <DataField>LocWeb</DataField>
+        </Field>
+        <Field Name="PostingDate">
+          <DataField>PostingDate</DataField>
+        </Field>
+        <Field Name="BuyfromVendorNo_PurchaseHeader">
+          <DataField>BuyfromVendorNo_PurchaseHeader</DataField>
+        </Field>
+        <Field Name="Project_Code">
+          <DataField>Project_Code</DataField>
+        </Field>
+        <Field Name="ShipToAdd2">
+          <DataField>ShipToAdd2</DataField>
+        </Field>
+        <Field Name="LocName2">
+          <DataField>LocName2</DataField>
+        </Field>
+        <Field Name="Comp_Pic">
+          <DataField>Comp_Pic</DataField>
+        </Field>
+        <Field Name="Comp_gst">
+          <DataField>Comp_gst</DataField>
+        </Field>
+        <Field Name="Comp_pan">
+          <DataField>Comp_pan</DataField>
+        </Field>
+        <Field Name="ShipToName">
+          <DataField>ShipToName</DataField>
+        </Field>
+        <Field Name="ShipToAdd">
+          <DataField>ShipToAdd</DataField>
+        </Field>
+        <Field Name="ShiptoCity">
+          <DataField>ShiptoCity</DataField>
+        </Field>
+        <Field Name="ShiptoPostCode">
+          <DataField>ShiptoPostCode</DataField>
+        </Field>
+        <Field Name="StateCode">
+          <DataField>StateCode</DataField>
+        </Field>
+        <Field Name="BillToName">
+          <DataField>BillToName</DataField>
+        </Field>
+        <Field Name="BillToAdd">
+          <DataField>BillToAdd</DataField>
+        </Field>
+        <Field Name="BillTocity">
+          <DataField>BillTocity</DataField>
+        </Field>
+        <Field Name="BillTogst">
+          <DataField>BillTogst</DataField>
+        </Field>
+        <Field Name="BilltostateDes">
+          <DataField>BilltostateDes</DataField>
+        </Field>
+        <Field Name="BillTocontactNo">
+          <DataField>BillTocontactNo</DataField>
+        </Field>
+        <Field Name="BillToCin">
+          <DataField>BillToCin</DataField>
+        </Field>
+        <Field Name="BillToPan">
+          <DataField>BillToPan</DataField>
+        </Field>
+        <Field Name="BillEmail">
+          <DataField>BillEmail</DataField>
+        </Field>
+        <Field Name="ReportForNavId_5701">
+          <DataField>ReportForNavId_5701</DataField>
+        </Field>
+        <Field Name="CopyText">
+          <DataField>CopyText</DataField>
+        </Field>
+        <Field Name="SrNo">
+          <DataField>SrNo</DataField>
+        </Field>
+        <Field Name="ReportForNavId_6455">
+          <DataField>ReportForNavId_6455</DataField>
+        </Field>
+        <Field Name="ReportForNavId_1570">
+          <DataField>ReportForNavId_1570</DataField>
+        </Field>
+        <Field Name="LineAmount_PurchaseLine">
+          <DataField>LineAmount_PurchaseLine</DataField>
+        </Field>
+        <Field Name="LineAmount_PurchaseLineFormat">
+          <DataField>LineAmount_PurchaseLineFormat</DataField>
+        </Field>
+        <Field Name="LineDiscountAmount_PurchaseLine">
+          <DataField>LineDiscountAmount_PurchaseLine</DataField>
+        </Field>
+        <Field Name="LineDiscountAmount_PurchaseLineFormat">
+          <DataField>LineDiscountAmount_PurchaseLineFormat</DataField>
+        </Field>
+        <Field Name="GSGSTPercent">
+          <DataField>GSGSTPercent</DataField>
+        </Field>
+        <Field Name="GSGSTPercentFormat">
+          <DataField>GSGSTPercentFormat</DataField>
+        </Field>
+        <Field Name="GSGSTAmt2">
+          <DataField>GSGSTAmt2</DataField>
+        </Field>
+        <Field Name="GSGSTAmt2Format">
+          <DataField>GSGSTAmt2Format</DataField>
+        </Field>
+        <Field Name="GCGSTAmt2">
+          <DataField>GCGSTAmt2</DataField>
+        </Field>
+        <Field Name="GCGSTAmt2Format">
+          <DataField>GCGSTAmt2Format</DataField>
+        </Field>
+        <Field Name="GIGSTAmt2">
+          <DataField>GIGSTAmt2</DataField>
+        </Field>
+        <Field Name="GIGSTAmt2Format">
+          <DataField>GIGSTAmt2Format</DataField>
+        </Field>
+        <Field Name="GCGSTPercent">
+          <DataField>GCGSTPercent</DataField>
+        </Field>
+        <Field Name="GCGSTPercentFormat">
+          <DataField>GCGSTPercentFormat</DataField>
+        </Field>
+        <Field Name="GIGSTPercent">
+          <DataField>GIGSTPercent</DataField>
+        </Field>
+        <Field Name="GIGSTPercentFormat">
+          <DataField>GIGSTPercentFormat</DataField>
+        </Field>
+        <Field Name="Amountinwords">
+          <DataField>Amountinwords</DataField>
+        </Field>
+        <Field Name="Description_PurchaseLine">
+          <DataField>Description_PurchaseLine</DataField>
+        </Field>
+        <Field Name="UnitofMeasure_PurchaseLine">
+          <DataField>UnitofMeasure_PurchaseLine</DataField>
+        </Field>
+        <Field Name="Quantity_PurchaseLine">
+          <DataField>Quantity_PurchaseLine</DataField>
+        </Field>
+        <Field Name="Quantity_PurchaseLineFormat">
+          <DataField>Quantity_PurchaseLineFormat</DataField>
+        </Field>
+        <Field Name="HSNSACCode_PurchaseLine">
+          <DataField>HSNSACCode_PurchaseLine</DataField>
+        </Field>
+        <Field Name="No_PurchaseLine">
+          <DataField>No_PurchaseLine</DataField>
+        </Field>
+        <Field Name="DirectUnitCost_PurchaseLine">
+          <DataField>DirectUnitCost_PurchaseLine</DataField>
+        </Field>
+        <Field Name="DirectUnitCost_PurchaseLineFormat">
+          <DataField>DirectUnitCost_PurchaseLineFormat</DataField>
+        </Field>
+        <Field Name="freightAmnt2">
+          <DataField>freightAmnt2</DataField>
+        </Field>
+        <Field Name="freightAmnt2Format">
+          <DataField>freightAmnt2Format</DataField>
+        </Field>
+        <Field Name="SrNo2">
+          <DataField>SrNo2</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
